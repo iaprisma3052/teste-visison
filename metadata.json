@@ -1,0 +1,8 @@
+{
+  "name": "PRISMA Trading Bot",
+  "description": "A high-performance trading assistant using computer vision and AI analysis to identify market trends and generate signals based on live screen capture.",
+  "requestFramePermissions": [
+    "camera",
+    "display-capture"
+  ]
+}
